@@ -1,0 +1,48 @@
+// Footer.js
+import React from 'react';
+
+const Footer = () => {
+  return (
+    <footer className="bg-dark text-light pt-4 pb-3 mt-auto">
+      <div className="container">
+        <div className="row text-center text-md-start">
+          {/* Column 1: About */}
+          <div className="col-md-4 mb-3">
+            <h5>About </h5>
+            <p className="small">
+              I am committed to providing the best services  to our clients  with integrity and transparency.
+            </p>
+          </div>
+
+          {/* Column 2: Links */}
+          <div className="col-md-4 mb-3">
+            <h5>Quick Links</h5>
+            <ul className="list-unstyled">
+              <li><a href="/" className="text-light text-decoration-none">Home</a></li>
+              <li><a href="/services" className="text-light text-decoration-none">Services</a></li>
+              <li><a href="/about" className="text-light text-decoration-none">About</a></li>
+              <li><a href="/contact" className="text-light text-decoration-none">Contact</a></li>
+            </ul>
+          </div>
+
+          {/* Column 3: Contact */}
+          <div className="col-md-4 mb-3">
+            <h5>Contact</h5>
+            <p className="small mb-1">Email: info@example.com</p>
+            <p className="small mb-1">Phone: +123 456 7890</p>
+            <p className="small">Address: 123 Main St, City, Country</p>
+          </div>
+        </div>
+
+        <hr className="bg-light" />
+
+        <div className="text-center small">
+          &copy; {new Date().getFullYear()} Your Company. All rights reserved.
+        </div>
+      </div>
+    </footer>
+  );
+
+};
+
+export default Footer;
